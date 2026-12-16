@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+plotly
+fpdf2
+requests
+google-auth
+google-auth-oauthlib
+google-api-python-client
