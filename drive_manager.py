@@ -98,8 +98,8 @@ def _find_or_create_folder(service, folder_name, parent_id=None, log_callback=No
 
 
 def ensure_project_folders(service, log_callback=None):
-    """Auto-create Telecom_AI_Project and its 4 subfolders in the user's Google Drive."""
-    root_id = _find_or_create_folder(service, "Telecom_AI_Project", None, log_callback)
+    """Auto-create Telecom_AI_Platform_V2 and its 4 subfolders in the user's Google Drive."""
+    root_id = _find_or_create_folder(service, "Telecom_AI_Platform_V2", None, log_callback)
     folders = {"root": root_id}
     for sub in ["raw_data", "database", "models", "outputs"]:
         folders[sub] = _find_or_create_folder(service, sub, root_id, log_callback)
